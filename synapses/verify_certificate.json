@@ -1,0 +1,23 @@
+{
+  "target_repo": "retina",
+  "decision": "🟡 CERTIFIED_WITH_WARNINGS",
+  "certified": true,
+  "blockers_count": 0,
+  "warnings_count": 2,
+  "blockers": [],
+  "warnings": [
+    "manifest: BOM 62.5% (missing: ['contract.json', 'synapses/state.json', '.gitignore'])",
+    "review: 4 standard compliance warnings"
+  ],
+  "station_verdicts": {
+    "clean": "🟡 WARN_HYGIENE",
+    "manifest": "62.5% BOM",
+    "review": "🟡 WARN_STANDARD_DRIFT",
+    "testing": "🟢 PASS_ALL_TESTS"
+  },
+  "contract": "bodhi.verify.v2",
+  "epoch": 1,
+  "timestamp": 1798505981,
+  "updated_utc": "2026-12-29 00:59 UTC",
+  "quantum_cid": "4da4f8ea229103f34bb759d89ad5dedc0675f43cc7594aacb787bfd5b61ebaf65af9115dcdfb0580f3cdd6ef7db806a15059f78ec292b7e3ae35028b7d467356"
+}
