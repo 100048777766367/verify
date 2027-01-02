@@ -1,10 +1,10 @@
 {
     "contract": "bodhi.verify.v2",
     "identity": "100048777766367/verify",
-    "epoch": 11,
-    "timestamp": 1798842001,
+    "epoch": 12,
+    "timestamp": 1798872219,
     "target_repo": "retina",
     "decision": "🟡 CERTIFIED_WITH_WARNINGS",
     "certified": true,
-    "cid": "e6ad9cc4b252d241c741bb516245354f839a6ead69d65e0a04d4aeadfc3b811a24f7128c7e77afa1c403d825ef7e86da0a8924e620e66dea8fd24a41beccf77c"
+    "cid": "e351f0a4641977ecfe48785ee707ab165af272dd07d2f517543bda7782195fc179e7628b2799d8b81f70561869eceecc22c37c1903ed9e59a9b3817e1a368a18"
 }
