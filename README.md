@@ -1,7 +1,7 @@
 # ✅ BODHI VERIFY v2.0 — TRẠM NGHIỆM THU THỰC CHỨNG ĐA CỔNG
 
-> **Hợp đồng:** `bodhi.verify.v2` | **Kỷ nguyên:** `#12` | **Cập nhật:** `2027-01-02 06:43 UTC` | **Phán quyết:** **🟡 CERTIFIED_WITH_WARNINGS**
-> **Đối tượng nghiệm thu:** `100048777766367/retina` | **Chứng chỉ CID:** `e351f0a4641977ecfe48785e...`
+> **Hợp đồng:** `bodhi.verify.v2` | **Kỷ nguyên:** `#13` | **Cập nhật:** `2027-01-02 15:28 UTC` | **Phán quyết:** **🟡 CERTIFIED_WITH_WARNINGS**
+> **Đối tượng nghiệm thu:** `100048777766367/retina` | **Chứng chỉ CID:** `64e598e266199d8c022486cd...`
 
 | Trạm Đầu Vào | Kết Quả Live |
 | :--- | :---: |
